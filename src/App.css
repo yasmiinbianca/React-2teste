@@ -1,0 +1,16 @@
+header{
+    margin-top: 3vh;
+    margin-left: 2.5vh;
+}
+button{
+    background: #eeeeee;
+    color: black;
+    border-radius: 35px;
+    border: #eeeeee;
+    height: 4.3vh;
+    width: 4.3vh;
+}
+.botao2 {
+    float: right;
+    margin-right: 2.5vh;
+}
